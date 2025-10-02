@@ -1,0 +1,105 @@
+# 📘 1 Million AI Prompters — Notes
+
+Module 1
+---
+
+## 1. What's **NOT** AI
+- ❌ Evil robot (sci-fi fiction)  
+- ❌ IVR (Interactive Voice Response systems)  
+- ❌ Basic Chatbots (rule-based, no real learning)  
+- ❌ AI in refrigerator (just automation)  
+- ❌ `if-else` systems  
+
+**✅ What is AI?**  
+- Systems like **ChatGPT, Claude AI**, etc.  
+- Understand **natural language**  
+- Learn from **user interactions**  
+- Can be deployed on many devices  
+- **Data-driven** → AI improves as it learns from more data  
+
+---
+
+## 2. How Does AI Learn?
+- Learns from **data**, similar to how the human brain needs nourishment.  
+- **More data → stronger AI**.  
+- Uses **data cleaning**:  
+  - Removes unwanted / repeated data  
+  - Organizes raw data into useful form  
+
+---
+
+## 3. Life Cycle of AI
+- **Learning (Training)**  
+  - Requires huge data, computing power, and scientists.  
+  - High cost.  
+- **Inference (Application)**  
+  - AI generates outputs based on what it learned.  
+  - Uses its "intelligence" to respond in new contexts.  
+
+---
+
+## 4. Types of AI
+- **Narrow AI (Weak AI)**  
+  - Specialized in a single domain.  
+  - Very precise, but cannot work outside that domain.  
+
+- **General AI (Strong AI)**  
+  - Hypothetical future AI.  
+  - Can answer **any question**, even outside training.  
+
+---
+
+## 5. Examples of Narrow AI
+- AI trained on specific datasets (e.g., factory damage detection via images).  
+- **AlphaGo** (game AI).  
+- **ChatGPT** (NLP-focused).  
+
+---
+
+## 6. AI vs ML vs Deep Learning
+- **AI** → Branch of computer science (building intelligent systems).  
+- **ML (Machine Learning)** → Subfield of AI.  
+  - Systems that **learn & adapt from data**.  
+- **Deep Learning** → Subfield of ML.  
+  - Uses **multi-layer neural networks** (inspired by human brain).  
+
+---
+
+## 7. Can AI Become General & Pass the Turing Test?
+- Companies are working on it, but **none yet**.  
+- **Turing Test**: Measures if AI can mimic a human convincingly.  
+
+---
+
+## 8. Generative AI
+- Focused on **creating new content** (text, image, music, code, etc.).  
+
+---
+
+## 9. LLM (Large Language Models)
+- Trained on **huge datasets**.  
+- Example: GPT, Claude, Gemini, etc.  
+
+---
+
+## 10. Search Engines vs Generative AI
+- **Search Engines**:  
+  - Limited to indexed content.  
+  - Each query is independent.  
+- **Generative AI**:  
+  - Remains **context-aware** across conversation.  
+
+---
+
+## 11. Prompt
+- The **way we communicate with AI**.  
+- For LLMs, **better prompts = better outputs**.  
+- Longer, clearer prompts improve quality.  
+
+---
+
+## 12. Prompt Engineering
+- New job role focusing on **designing effective prompts**.  
+- Bridges the gap between **human intent** and **AI output**.  
+
+---
